@@ -30,6 +30,9 @@ Notes sur la sécurité informatique, les outils, les bonnes pratiques et le dur
 ### `templates/`
 Modèles de documentation, rapports, schémas et autres fichiers réutilisables.
 
+### `js/`
+Modèles de documentation sur le javascript.
+
 ### `assets/`
 Icônes, images et autres ressources utilisées dans la documentation.
 

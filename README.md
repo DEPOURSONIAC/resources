@@ -1,52 +1,68 @@
 # ressources
 
-Bienvenue sur mon dépôt :)
+Bienvenue sur mon dépôt ! :)
 
-Ce dépôt a pour objectif de centraliser de la documentation, des ressources, des références techniques et des outils utiles pour l'admin systèmes et réseaux, la virtualisation, la cybersécurité et le dév.
+Ce dépôt a pour objectif de centraliser de la documentation technique, des ressources, des références et des outils utiles dans les domaines de l'administration systèmes et réseaux, de la virtualisation, de la cybersécurité et du développement.
+
+Il constitue une base de connaissances personnelle, organisée pour faciliter la consultation, l'apprentissage et la résolution de problèmes techniques.
 
 ## Structure du dépôt
 
 ### `bios/`
-Documentation sur les BIOS et les menus de démarrage des principaux constructeurs.
+Documentation sur les BIOS/UEFI : constructeurs, paramètres matériels, options de démarrage, Secure Boot, TPM, virtualisation et dépannage.
 
 ### `network/`
-Documentation réseau : ports, VLAN, adressage IP, sous-réseaux, protocoles, dépannage et autres références.
+Documentation sur les réseaux : adressage IP, sous-réseaux, VLAN, DHCP, DNS, routage, protocoles, équipements réseau et dépannage.
 
 ### `git/`
-Guides d'utilisation de Git et GitHub, commandes essentielles, workflows et bonnes pratiques.
+Guides d'utilisation de Git et GitHub : commandes essentielles, gestion des branches, workflows et bonnes pratiques.
 
 ### `linux/`
-Documentation Linux, commandes utiles, administration système et dépannage.
+Documentation Linux : commandes utiles, administration système, gestion des utilisateurs, services, permissions et dépannage.
 
 ### `windows/`
-Documentation Windows, PowerShell, Active Directory, GPO et administration système.
+Documentation Windows : administration système, PowerShell, Active Directory, stratégies de groupe (GPO), configuration et dépannage.
 
 ### `virtualization/`
-Documentation sur VMware, Proxmox, Hyper-V, VirtualBox et les bonnes pratiques de virtualisation.
+Documentation sur les technologies et solutions de virtualisation : VMware, Proxmox, Hyper-V, VirtualBox, gestion des machines virtuelles et bonnes pratiques.
 
 ### `cybersecurity/`
-Notes sur la sécurité informatique, les outils, les bonnes pratiques et le durcissement des systèmes.
+Ressources sur la cybersécurité : sécurité informatique, outils, bonnes pratiques, durcissement des systèmes et sensibilisation aux risques.
 
 ### `templates/`
-Modèles de documentation, rapports, schémas et autres fichiers réutilisables.
+Modèles réutilisables : documentation, rapports, procédures, schémas et autres supports.
 
 ### `js/`
-Modèles de documentation sur le javascript.
+Ressources et modèles de documentation sur JavaScript : syntaxe, concepts, exemples et bonnes pratiques.
 
 ### `assets/`
-Icônes, images et autres ressources utilisées dans la documentation.
+Ressources utilisées dans la documentation : icônes, images, illustrations et autres fichiers.
 
 ### `cheatsheets/`
-Fiches mémo regroupant les commandes et références les plus utilisées.
+Fiches mémo regroupant les commandes, syntaxes et références les plus utiles pour retrouver rapidement une information.
 
 ### `backup/`
-Documentation sur les stratégies de sauvegarde, la restauration et les bonnes pratiques.
+Documentation sur les stratégies de sauvegarde, les outils, les procédures de restauration et les bonnes pratiques.
 
 ### `references/`
-Références techniques : ports réseau, codes HTTP, acronymes, plages IP et autres informations utiles.
+Références techniques générales : ports réseau, codes HTTP, acronymes, plages d'adresses IP et autres informations utiles.
 
-## Objectif
+## Objectifs
 
-L'objectif de ce dépôt est de disposer d'une base de connaissances facile à consulter afin de gagner du temps lors de projets, d'installations ou d'opérations de dépannage.
+Ce dépôt a plusieurs objectifs :
 
-Ce dépôt est amené à évoluer régulièrement avec l'ajout de nouvelles ressources et documentations.
+- Centraliser les connaissances et ressources techniques dans un seul endroit.
+- Faciliter la consultation des documentations et procédures.
+- Retrouver rapidement des commandes, configurations et références.
+- Conserver des notes utiles pour les installations, les projets et le dépannage.
+- Approfondir et consolider mes connaissances techniques.
+
+## Évolution du dépôt
+
+Ce dépôt est amené à évoluer régulièrement avec l'ajout de nouvelles documentations, ressources, exemples et outils.
+
+L'organisation pourra également être adaptée au fil du temps afin de conserver une structure claire, cohérente et facile à maintenir.
+
+---
+
+*Une base de connaissances technique qui évolue au fil des apprentissages et des expériences.*
